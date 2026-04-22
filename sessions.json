@@ -1,0 +1,17 @@
+[
+  {"date": "2026-04-14 09:12", "name": "Nikita", "distractions": 2, "free_limit": 3, "charged": 0.0},
+  {"date": "2026-04-14 14:35", "name": "Daria",  "distractions": 8, "free_limit": 3, "charged": 2.50},
+  {"date": "2026-04-15 10:05", "name": "Nikita", "distractions": 5, "free_limit": 3, "charged": 1.00},
+  {"date": "2026-04-15 11:48", "name": "Alex",   "distractions": 1, "free_limit": 5, "charged": 0.0},
+  {"date": "2026-04-15 16:20", "name": "Daria",  "distractions": 11, "free_limit": 3, "charged": 4.00},
+  {"date": "2026-04-16 09:00", "name": "Alex",   "distractions": 3, "free_limit": 5, "charged": 0.0},
+  {"date": "2026-04-16 13:15", "name": "Nikita", "distractions": 7, "free_limit": 3, "charged": 2.00},
+  {"date": "2026-04-17 10:30", "name": "Daria",  "distractions": 4, "free_limit": 3, "charged": 0.50},
+  {"date": "2026-04-17 15:00", "name": "Nikita", "distractions": 9, "free_limit": 3, "charged": 3.00},
+  {"date": "2026-04-18 09:45", "name": "Alex",   "distractions": 6, "free_limit": 5, "charged": 0.50},
+  {"date": "2026-04-18 14:10", "name": "Daria",  "distractions": 3, "free_limit": 3, "charged": 0.0},
+  {"date": "2026-04-19 10:00", "name": "Nikita", "distractions": 4, "free_limit": 3, "charged": 0.50},
+  {"date": "2026-04-20 11:20", "name": "Alex",   "distractions": 12, "free_limit": 5, "charged": 3.50},
+  {"date": "2026-04-21 09:30", "name": "Daria",  "distractions": 2, "free_limit": 3, "charged": 0.0},
+  {"date": "2026-04-22 10:15", "name": "Nikita", "distractions": 6, "free_limit": 3, "charged": 1.50}
+]
